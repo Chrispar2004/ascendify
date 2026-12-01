@@ -4,4 +4,4 @@ Ascendify is a mobile self-improvement application combining daily habit trackin
 
 The implementation follows a three-tier architecture: React Native/Expo for the frontend, Node.js/Express for the backend, and MongoDB Atlas for the database. The app features JWT-based user authentication, weight tracking, bilingual support, and a complete statistics system. The backend was deployed on Railway.
 
-**Live API:** https://railway.app
+**Live API:** https://ascendify-backend-production.up.railway.app
