@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Ascendify",
+    "slug": "ascendify-new",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/badge.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+  "image": "./assets/adaptive-icon.png",
+  "resizeMode": "contain",
+  "backgroundColor": "#0f0f1a"
+},
+    "androidStatusBar": {
+      "backgroundColor": "#0f0f1a",
+      "barStyle": "light-content"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2d1b69"
+      },
+      "backgroundColor": "#0f0f1a",
+      "package": "com.ascendify.app",
+      "predictiveBackGestureEnabled": false,
+      "softwareKeyboardLayoutMode": "pan"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7334980c-a950-464a-8386-c16185d9e846"
+      }
+    }
+  }
+}
